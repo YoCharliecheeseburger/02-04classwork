@@ -42,6 +42,8 @@ function analyzeNumbers(numbers) {
     }
 
     idk
+
+    forgot to put all of it into an object 
     */
 }
 
